@@ -1,0 +1,8 @@
+search:
+  xcrawl_api_key: ""            # XCrawl API Key（免费注册: https://www.xcrawl.com）
+  request_delay: 1              # 请求间隔秒数
+  max_results_per_source: 5     # 每个来源最多几条结果
+
+output:
+  format: "markdown"            # 目前只支持 markdown
+  default_dir: "./reports"      # 报告默认输出目录

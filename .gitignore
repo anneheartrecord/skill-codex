@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# local config with potential secrets (only *.example.* is tracked)
+config.yaml
+config.conf
+config.json
+.env
+
+# data / logs / transient
+*.log
+*.db
+*.sqlite*
+.DS_Store

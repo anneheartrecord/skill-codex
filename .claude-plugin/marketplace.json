@@ -1,0 +1,93 @@
+{
+  "name": "skill-codex",
+  "owner": {
+    "name": "anneheartrecord"
+  },
+  "metadata": {
+    "description": "A codex of Claude Code skills by anneheartrecord — content & knowledge, career & recruiting, personality, investing, and dev tools",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "content-knowledge",
+      "description": "Capture, clean, and convert content into your knowledge base",
+      "source": "./",
+      "strict": false,
+      "version": "0.1.0",
+      "author": { "name": "anneheartrecord" },
+      "homepage": "https://github.com/anneheartrecord/skill-codex",
+      "repository": "https://github.com/anneheartrecord/skill-codex",
+      "keywords": ["obsidian", "transcript", "markdown", "writing", "memory"],
+      "category": "productivity",
+      "skills": [
+        "./skills/florilegium",
+        "./skills/de-ai-flavor",
+        "./skills/doc-memory-extractor",
+        "./skills/lakebook-converter"
+      ]
+    },
+    {
+      "name": "career-recruiting",
+      "description": "Job hunting and recruiting: find developers, background-check companies, generate weekly reports",
+      "source": "./",
+      "strict": false,
+      "version": "0.1.0",
+      "author": { "name": "anneheartrecord" },
+      "homepage": "https://github.com/anneheartrecord/skill-codex",
+      "repository": "https://github.com/anneheartrecord/skill-codex",
+      "keywords": ["recruiting", "github", "email", "background-check", "weekly-report"],
+      "category": "productivity",
+      "skills": [
+        "./skills/github-recruiter",
+        "./skills/offer-radar",
+        "./skills/weekly-report-generator"
+      ]
+    },
+    {
+      "name": "personality-analysis",
+      "description": "MBTI analysis for humans (via chat) and AI agents (via scan)",
+      "source": "./",
+      "strict": false,
+      "version": "0.1.0",
+      "author": { "name": "anneheartrecord" },
+      "homepage": "https://github.com/anneheartrecord/skill-codex",
+      "repository": "https://github.com/anneheartrecord/skill-codex",
+      "keywords": ["mbti", "personality", "agent", "analysis"],
+      "category": "fun",
+      "skills": [
+        "./skills/talk-mbti",
+        "./skills/agent-mbti"
+      ]
+    },
+    {
+      "name": "investing",
+      "description": "Investing and business-thinking frameworks distilled into runnable skills",
+      "source": "./",
+      "strict": false,
+      "version": "0.1.0",
+      "author": { "name": "anneheartrecord" },
+      "homepage": "https://github.com/anneheartrecord/skill-codex",
+      "repository": "https://github.com/anneheartrecord/skill-codex",
+      "keywords": ["investing", "duanyongping", "decision-making"],
+      "category": "knowledge",
+      "skills": [
+        "./skills/duanyongping-perspective"
+      ]
+    },
+    {
+      "name": "dev-tools",
+      "description": "Developer utilities, e.g. searching local AI CLI session history",
+      "source": "./",
+      "strict": false,
+      "version": "0.1.0",
+      "author": { "name": "anneheartrecord" },
+      "homepage": "https://github.com/anneheartrecord/skill-codex",
+      "repository": "https://github.com/anneheartrecord/skill-codex",
+      "keywords": ["search", "sessions", "claude-code", "codex"],
+      "category": "productivity",
+      "skills": [
+        "./skills/spool"
+      ]
+    }
+  ]
+}
